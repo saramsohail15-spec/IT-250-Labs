@@ -18,4 +18,4 @@ The objective of this lab was to analyze a real-world enterprise infrastructure 
 This lab demonstrated the risks associated with single points of failure in enterprise network design. In real-world environments, organizations should implement redundancy, staged configuration changes, and out-of-band access mechanisms to ensure continued operability during critical network failures.
 
 ## 📸 Proof of Work
-![Network Diagram Placeholder](link-to-your-image-here.png)
+lab-01/network-diagram.png
